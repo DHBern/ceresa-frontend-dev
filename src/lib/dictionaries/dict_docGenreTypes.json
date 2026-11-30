@@ -69,7 +69,7 @@
 			"pubPlace": "Sede di pubblicazione",
 			"hasAudio": "Con audio"
 		},
-		"docTypes": { "posthum": "Postumi", "unpublished": "Inediti", "published": "Eiti" },
+		"docTypes": { "posthum": "Postumi", "unpublished": "Inediti", "published": "Editi" },
 		"languages": { "it": "Italiano", "de": "Tedesco", "fr": "Francese" },
 		"none_labels": {
 			"language": "-",
