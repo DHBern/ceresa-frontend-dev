@@ -11,9 +11,11 @@
 
 	// Props
 	let audioSrc = $derived(
-		(currentlyPlayingAudio.value?.audioMaterial?.path || '') +
-			'/' +
-			(currentlyPlayingAudio.value?.audioMaterial?.filename || '')
+		resolve(
+			(currentlyPlayingAudio.value?.audioMaterial?.path || '') +
+				'/' +
+				(currentlyPlayingAudio.value?.audioMaterial?.filename || '')
+		)
 	);
 	let chapters = $derived([
 		{ id: '0', chapName: '', time: 0 },

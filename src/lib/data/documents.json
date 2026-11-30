@@ -2488,7 +2488,10 @@
 					"filename_or_url_preview": "A-1-b_6-5_003.tif"
 				},
 				"crossReferences": {
-					"group_ids": ["group_012"]
+					"group_ids": ["group_012"],
+					"linked_documents": {
+						"audio": ["audio_0007"]
+					}
 				},
 				"publication": {
 					"pub_type": "postumo",
@@ -6109,15 +6112,13 @@
 				},
 				"crossReferences": {
 					"cited_documents": {},
-					"linked_documents": {
-						"audio": ["audio_0007"]
-					},
+					"linked_documents": {},
 					"cited_entities": {},
 					"linked_entities": {}
 				},
 				"audioMaterial": {
 					"path": "/audio/RSI_2-piccolo-dizionario",
-					"filename": "1799073_Liberalizzazione dell aborto.mp3",
+					"filename": "1799073_Liberalizzazione_dell_aborto.mp3",
 					"metadata": {
 						"chapters": [
 							{
@@ -6246,7 +6247,7 @@
 				},
 				"audioMaterial": {
 					"path": "/audio/RSI_2-piccolo-dizionario",
-					"filename": "1798382_Anima Maschile Morale.mp3",
+					"filename": "1798382_Anima_Maschile_Morale.mp3",
 					"metadata": {
 						"chapters": [
 							{
@@ -6330,7 +6331,7 @@
 				},
 				"audioMaterial": {
 					"path": "/audio/RSI_2-piccolo-dizionario",
-					"filename": "1798382_Anima Maschile Morale.mp3",
+					"filename": "1798382_Anima_Maschile_Morale.mp3",
 					"metadata": {
 						"chapters": [
 							{
