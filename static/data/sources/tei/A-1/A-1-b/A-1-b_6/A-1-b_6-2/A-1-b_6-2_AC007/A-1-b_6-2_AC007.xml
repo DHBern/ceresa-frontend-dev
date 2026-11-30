@@ -57,18 +57,22 @@
          <div>
             <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/ceresa/A-1-b_6-2_041.tif"/>
             <ab><fw type="pageNum" place="topright">1</fw></ab>
-               <head>C<del>TO</del><add place="over" hand="#hw">A</add><del>O</del><add place="over" hand="#hw">T</add>OLICA (CHIESA LA)</head>  
+            <head><choice><sic>C<del>TOO</del><add place="over" hand="#hw">AT</add>OLICA</sic><corr>CATTOLICA</corr></choice> (CHIESA LA)
+               </head>  
                <p>
                   <lb xml:id="p001_l"/>È l'amministratrice del peccato originale <del>è</del> e ciò ne spiega 
                   <lb xml:id="p001_l_1"/>sia <del>l'</del><add place="above">la pretesa di</add> universalità che la misoginia,
                   <add place="above">di fatto</add> dato che tale peccato è, 
-               <lb xml:id="p001_l_2"/>universalmente diffuso e che [cassato_ds[ne è istigatrice la donna. la]] [intsup[alloggia nella donna. Quest'ultima]] 
-               <lb xml:id="p001_l_3"/>[cassato_ds[verità assoluta al suo proposito afferma che ne sia istigatri-]] [intsup[affermazione costituisce in effetti la verità assoluta della]] 
-               <lb xml:id="p001_r_1_tl_19"/>[cassato_ds[ce la donna.]] [intsup[chisa cattolica,] correttamente dogmatica come a una verità 
+               <lb xml:id="p001_l_2"/>universalmente diffuso e che <del>ne è istigatrice la donna. la</del> <add place="above">
+                  alloggia nella donna. Quest'ultima</add>
+               <lb xml:id="p001_l_3"/><del>verità assoluta al suo proposito afferma che ne sia istigatri-</del>
+                  <add place="above">affermazione costituisce in effetti la verità assoluta della</add> 
+                  <lb xml:id="p001_r_1_tl_19"/><del>ce la donna.</del> <add place="above">chisa cattolica,</add> correttamente dogmatica come a una verità 
                <lb xml:id="p001_r_1_tl_20"/>assoluta si conviene, né possono esservi dubbi sulla sua uni<pc>-</pc><lb xml:id="p001_r_1_tl_21" break="no"/>versalità non soltanto perché vi sono donne in ogni angolo del<pc>-</pc><lb xml:id="p001_r_1_tl_22" break="no"/>la terra ma anche perché malauguratamente dal peccato original 
                <lb xml:id="p001_r_1_tl_23"/>prende origine la continuazione della specie, perlomeno per 
                <lb xml:id="p001_r_1_tl_24"/>quanto riguarda il genere umano poiché la sessualità de[cassato_ds[g]][sscr[l]]le 
-               <lb xml:id="p001_l_5"/>altre speci viventi, vegetali e animali, non costinuiscono pec<pc>-</pc><lb xml:id="p001_l_6" break="no"/>cato nè originale nè altro. [cassato_ds[Tale discriminazione appare corret-]] [intsup[L'assenza del peccato originale]] 
+               <lb xml:id="p001_l_5"/>altre speci viventi, vegetali e animali, non costinuiscono pec<pc>-</pc><lb xml:id="p001_l_6" break="no"/>cato nè originale nè altro. [cassato_ds[Tale discriminazione appare corret-]]
+                  [intsup[L'assenza del peccato originale]] 
                <lb xml:id="p001_l_7"/>[cassato_ds[ta quando si consideri che nel mondo animale extra-umano e in]] [intsup[nel mondo animale extra-umano e in quello vegetale appare ol-]] 
                <lb xml:id="p001_l_8"/>[cassato_ds[quello vegestale]] [intsup[tremodo corretta e confermata] dalla [cassato_ds[prassi]] scienza, in quanto 
                <lb xml:id="p001_r_1_tl_37"/>maschi e femmine animali e vegetali praticano una sessualità 

@@ -55,7 +55,7 @@
    <text>
       <body>
          <div>
-            <div xml:id="A-1-b_6-5_AC003_a">
+            <div xml:id="A-1-b_6-5_AC003_b">
             <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/ceresa/A-1-b_6-5_003.tif"
                   n="1"/><head>aborto</head>
              <ab>
@@ -97,8 +97,8 @@
                      <lb xml:id="p001_r_2_tl_21"/>tuttavia trarre particolarmente in errore questa
                      <lb xml:id="p001_r_2_tl_22"/>apparente protervia dell'una e dell'altra
                   istituzione <lb xml:id="p001_r_2_tl_23"/>qui annoverate, i censimenti progredendo 
-                     <add place="margin" hand="#hw">anzitutto e </add> notoria<pc>-</pc><lb
-                        xml:id="p001_r_2_tl_24" break="no"/>mente <metamark xml:id="mm1">anzitutto e</metamark><metamark target="#mm1"></metamark> su basi statistiche e <del>non</del>
+                     <add place="margin" hand="#hw">anzitutto e</add> notoria<pc>-</pc><lb
+                        xml:id="p001_r_2_tl_24" break="no"/>mente <del><metamark xml:id="mm1">anzitutto e</metamark><metamark target="#mm1"></metamark></del> su basi statistiche e <del>non</del>
                   quindi nume<pc>-</pc><lb xml:id="p001_r_2_tl_25" break="no"/>riche e non più
                   selettive; e secondariamente <lb xml:id="p001_r_2_tl_27"/>non essendo essi legati
                   né in alcun modo <lb xml:id="p001_r_2_tl_29"/>condizionati <del>dalla</del>
@@ -112,7 +112,7 @@
             </div>
             
             
-            <div xml:id="A-1-b_6-5_AC003_b">
+            <div xml:id="A-1-b_6-5_AC003_a">
                <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/ceresa/A-1-b_6-5_009.tif"
                   n="1"/>
                <head>ABORTO (Liberalizzazione del)</head>
@@ -170,7 +170,7 @@
                   dell'altro, lasciato di fatto to<pc>-</pc><lb xml:id="p003_r_tl_4" break="no"/>talmente in disparte, la regolamentazione
                   riproduttiva ha in realtà <lb xml:id="p003_r_tl_5"/>del tutto correttamente
                   recepito lo stato di maggiore importanza ri<pc>-</pc><lb xml:id="p003_r_tl_6" break="no"/>vestito nella questione dal produttore
-                  effettivo o detentore<del>del prod</del>
+                  effettivo o detentore <del>del prod</del>
                   <lb xml:id="p003_r_tl_7"/>materiale unico del prodotto in causa. Difficilmente
                   infatti avrebbe <lb xml:id="p003_r_tl_8"/>potuto esercitarsi sul concorrente
                   emarginato, il ruolo di costui es<pc>-</pc><lb xml:id="p003_r_tl_9" break="no"/>sendo puramente ausiliario e quindi

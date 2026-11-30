@@ -64,17 +64,17 @@
             <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/ceresa/A-1-b_6-2_002.tif"
                   n="1"/>
             <head><lb xml:id="p002_r_tl_1"/>ANIMA</head><ab>
-               <fw type="pageNum" place="topright">1</fw></ab>
+               <fw type="pageNum" place="topright" hand="#hw">1</fw></ab>
             <p>
                   <lb xml:id="p002_r_tl_2"/>Secondo il dizionario, principio immateriale della vita
                   negli <lb xml:id="p002_r_tl_3"/>esseri viventi; mentre, sempre secondo il
                   dizionario, la <lb xml:id="p002_r_tl_4"
-                     /><ref><choice><orig><?oxy_comment_start author="eva" timestamp="20261118T163832+0100" comment="@Levyn: this has to be encoded as internal reference inside Piccolo Dizionario."?>VITA<?oxy_comment_end?></orig><reg><hi rendition="#i">vita</hi></reg></choice></ref>
+                     /><ref><choice><orig>VITA</orig><reg><hi rendition="#i">vita</hi></reg></choice></ref>
                   risulta essere la forza attiva propria degli esseri <lb xml:id="p002_r_tl_5"
                   />animali e vegetali in virtù della quale, oltre che muoversi, <lb
-                     xml:id="p002_r_tl_6"/>nutrirsi, assimilare e quant'altro, sono
-                  anche <choice><sic>il</sic><corr>in</corr></choice> grado di <lb
-                     xml:id="p002_r_tl_7"/>riprodursi sotto forme sempre uguali.</p> <p>
+                     xml:id="p002_r_tl_6"/>nutrirsi, assimilare e quant'altro, sono anche
+                  <choice><sic>il</sic><corr>in</corr></choice> grado di <lb xml:id="p002_r_tl_7"
+                  />riprodursi sotto forme sempre uguali.</p> <p>
                   <lb xml:id="p002_r_tl_8"/>Fra anima e vita corre dunque un rapporto di reciproca
                      dipen<del hand="#hw">d-</del><pc>-</pc><lb xml:id="p002_r_tl_9" break="no"
                   />denza il quale tuttavia non risulta indispensabile alla vita <lb
@@ -156,13 +156,12 @@
                   impalpabile e insipido, ma anche razzista.</p><p>
                   <lb xml:id="p003_tr_3_tl_18"/>È nondimeno studiata da apposite discipline e
                   amministrata da
-                     <choice><sic>apposi<pc>-</pc></sic><corr><del>apposi</del></corr></choice><?oxy_comment_start author="eva" timestamp="20260918T092704+0200" comment="probabilmente sic/corr: apposi
-te: cassato da Ceresa"?><lb xml:id="p003_tr_3_tl_19" break="no"
-                        /><del>te<?oxy_comment_end?></del><add place="above" hand="#hw"
-                     >specifiche</add> istituzioni quali filosofie e psicologie da una parte,
-                  chiese e ma<pc>-</pc><lb xml:id="p003_tr_3_tl_20" break="no"/>nicomi dall'altra,
-                  per non citare che le più note; e partecipa per <lb xml:id="p003_tr_3_tl_21"
-                  />estensione a tutte le attività umane, dalla riproduzione alla guerra, <lb
+                     <choice><sic>apposi<pc>-</pc></sic><corr><del>apposi</del></corr></choice><lb
+                     xml:id="p003_tr_3_tl_19" break="no"/><del>te</del><add place="above" hand="#hw"
+                     >specifiche</add> istituzioni quali filosofie e psicologie da una parte, chiese
+                  e ma<pc>-</pc><lb xml:id="p003_tr_3_tl_20" break="no"/>nicomi dall'altra, per non
+                  citare che le più note; e partecipa per <lb xml:id="p003_tr_3_tl_21"/>estensione a
+                  tutte le attività umane, dalla riproduzione alla guerra, <lb
                      xml:id="p003_tr_3_tl_22"/>nonché a quelle più squisitamente sociali, dalla
                   politica ai tribuna<pc>-</pc><lb xml:id="p003_tr_3_tl_23" break="no"/>li.</p><p>
                   <lb xml:id="p003_tr_3_tl_24"
