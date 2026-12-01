@@ -504,7 +504,9 @@
 		</nav>
 		<div class="my-10 mt-5">
 			<h1 class="h1">{data.genreTypeLabel}</h1>
-			<p class="max-w-prose">{data.genreTypeDescription}</p>
+			{#each data.genreTypeDescription as paragraph}
+				<p class="max-w-prose">{paragraph}</p>
+			{/each}
 		</div>
 
 		<!-- Tabs for dictionary selection -->

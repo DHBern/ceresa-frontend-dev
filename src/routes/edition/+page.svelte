@@ -13,17 +13,18 @@
 	</p>
 
 	<!-- Genre Sections -->
-	<section class={['mt-15 grid grid-cols-1 gap-y-20 md:gap-x-40 2xl:gap-x-20 2xl:grid-cols-3 py-5 md:grid-cols-2']}>
+	<section
+		class={[
+			'mt-15 grid grid-cols-1 gap-y-20 py-5 md:grid-cols-2 md:gap-x-40 2xl:grid-cols-3 2xl:gap-x-20'
+		]}
+	>
 		<!-- Posthumous -->
 		{#each Object.values(dict_docGenreTypes) as genre}
 			<div class="flex max-w-prose flex-col">
 				<h2 class="h4">{genre.label_plural}</h2>
-				<p class="line-clamp-5">{genre.description}</p>
+				<p class="line-clamp-5">{genre.description[0]}</p>
 				<div class="mt-5 flex flex-wrap justify-start gap-2">
-					<a
-						class="preset-btn-round --normal"
-						href={resolve(`/edition/${genre.slug}`)}
-					>
+					<a class="preset-btn-round --normal" href={resolve(`/edition/${genre.slug}`)}>
 						<i class="fa-arrow-right fa-solid mr-4" aria-hidden="true"></i>Vedi documenti</a
 					>
 				</div>
