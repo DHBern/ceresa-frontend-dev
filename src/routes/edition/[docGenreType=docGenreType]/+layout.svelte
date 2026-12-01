@@ -21,8 +21,8 @@
 	let { data, children }: { data: PageData; children: Snippet } = $props();
 
 	const dictItems = [
-		{ id: 'piccolo', label: doc_sequences.dictionaries.piccolo.label_long },
-		{ id: 'eliminabile', label: doc_sequences.dictionaries.eliminabile.label_long },
+		{ id: 'piccolo', label: `Faldone ${doc_sequences.dictionaries.piccolo.label_long}` },
+		{ id: 'eliminabile', label: `Faldone ${doc_sequences.dictionaries.eliminabile.label_long}` },
 		{ id: 'all', label: 'Tutti' }
 	];
 	function changeDict(value: string) {

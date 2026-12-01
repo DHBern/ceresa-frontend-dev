@@ -28,8 +28,8 @@
 			"piccolo": {
 				"type": "dictionary",
 				"url_overview": "/edition/dizionario?dict=piccolo",
-				"name": "Piccolo Dizionario",
-				"label_long": "Piccolo dizionario",
+				"name": "Dizionario",
+				"label_long": "Dizionario",
 				"docs": [
 					"posthum_A-1-b_6-2_AC001_a",
 					"posthum_A-1-b_6-2_AC002_a",

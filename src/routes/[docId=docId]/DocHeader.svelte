@@ -310,11 +310,11 @@
 					<!-- Genre -->
 					{#if doc_sequences.dictionaries['piccolo'].docs.includes(resDoc.item.slug)}
 						<a class="" href={resolve(doc_sequences.dictionaries['piccolo'].url_overview)}
-							>Piccolo Dizionario</a
+							>Dizionario</a
 						>
 					{:else if doc_sequences.dictionaries['eliminabile'].docs.includes(resDoc.item.slug)}
 						<a class="" href={resolve(doc_sequences.dictionaries['eliminabile'].url_overview)}
-							>Dizionario Eliminabile</a
+							>Dizionario eliminabile</a
 						>
 					{:else}
 						<a class="" href={resolve(`/edition/${dictGenre_current?.slug}`)}
