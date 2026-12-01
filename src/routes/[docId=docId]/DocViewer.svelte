@@ -415,7 +415,7 @@
 				]}
 			>
 				<h3
-					class="mb-5 w-max rounded-sm border border-amber-100 bg-amber-100 p-2 text-sm font-bold text-accent-foreground"
+					class="mb-5 w-max rounded-sm border border-amber-100 bg-amber-100 p-2 text-sm font-bold text-accent-foreground dark:text-background"
 				>
 					Traduzione editoriale
 				</h3>
