@@ -173,6 +173,12 @@ tei-p {
 	}
 }
 
+[data-textflow='fluid'] {
+	tei-fw[type='pageNum'] {
+		display: none;
+	}
+}
+
 /* -------------------------------- */
 /* Linebreaks and Hyphens */
 .mode-df {
