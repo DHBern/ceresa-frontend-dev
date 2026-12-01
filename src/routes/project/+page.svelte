@@ -82,9 +82,9 @@
 			L’Archivio svizzero di letteratura (ASL) della Biblioteca nazionale svizzera, con sede a
 			Berna, è partner importante del progetto. Nel 2003 la Confederazione Svizzera ha infatti
 			acquisito il <a href="https://ead.nb.admin.ch/html/ceresa.html">lascito di Alice Ceresa</a>,
-			di cui detieneinteramente i diritti dal 2024. Per questo motivo, gran parte del corpus
-			testuale che confluirànel progetto editoriale è stato selezionato dal patrimonio archivistico
-			dell’ASL, che supportaattivamente le ricerche e fornisce le riproduzioni da includere
+			di cui detiene interamente i diritti dal 2024. Per questo motivo, gran parte del corpus
+			testuale che confluirà nel progetto editoriale è stato selezionato dal patrimonio archivistico
+			dell’ASL, che supporta attivamente le ricerche e fornisce le riproduzioni da includere
 			nell’edizione digitale.
 		</p>
 	</section>
