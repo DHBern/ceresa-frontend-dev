@@ -3,7 +3,7 @@
 </script>
 <main class="mx-auto mt-10 w-full max-w-prose">
 	<section class="">
-		<h1 class="h1 mb-10">Project</h1>
+		<h1 class="h1 mb-10">Progetto</h1>
 		<h2 class="h2">
 			Edizione digitale degli inediti, dispersi, postumi. Gender, plurilinguismo, transnazionalità
 		</h2>
