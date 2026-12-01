@@ -117,8 +117,7 @@ export type TRegDict = {
 export type TRegTypes = keyof TRegister['register'];
 
 // Key Set
-export type TRegKeysFlat =
-	TPeopleKeys | TPlacesKeys | TOrgsKeys | TWorksKeys;
+export type TRegKeysFlat = TPeopleKeys | TPlacesKeys | TOrgsKeys | TWorksKeys;
 
 export type TRegKeysMap = {
 	people: TPeopleKeys;
@@ -133,11 +132,7 @@ export type TRegAttrsPlaces = keyof TRegister['register']['places'][TPlacesKeys]
 export type TRegAttrsOrgs = keyof TRegister['register']['orgs'][TOrgsKeys];
 export type TRegAttrsWorks = keyof TRegister['register']['works'][TWorksKeys];
 
-export type TRegAttrs =
-	| TRegAttrsPeople
-	| TRegAttrsPlaces
-	| TRegAttrsOrgs
-	| TRegAttrsWorks
+export type TRegAttrs = TRegAttrsPeople | TRegAttrsPlaces | TRegAttrsOrgs | TRegAttrsWorks;
 
 export type TRegAttrsMap = {
 	people: TRegAttrsPeople;
@@ -147,8 +142,7 @@ export type TRegAttrsMap = {
 };
 
 // Group Set
-export type TRegGroupsFlat =
-	TPeopleGroups | TPlacesGroups | TOrgsGroups | TWorksGroups;
+export type TRegGroupsFlat = TPeopleGroups | TPlacesGroups | TOrgsGroups | TWorksGroups;
 
 export type TRegGroupsMap = {
 	people: TPeopleGroups;

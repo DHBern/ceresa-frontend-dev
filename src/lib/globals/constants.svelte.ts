@@ -22,13 +22,13 @@ export const DOC_GENRETYPE_STYLES: Record<string, string> = {
 	traduzioni: 'bg-blue-100 text-blue-900',
 	dizionario: 'bg-blue-100 text-blue-900',
 	poesie: 'bg-blue-100 text-blue-900',
-	'testi_teatrali': 'bg-blue-100 text-blue-900'
+	testi_teatrali: 'bg-blue-100 text-blue-900'
 };
 
 export const DOCTYPE_STYLES: Record<string, string> = {
 	published: 'bg-violet-100 text-violet-900',
 	unpublished: 'bg-blue-100 text-blue-900',
-	posthum: 'bg-green-100 text-green-900',
+	posthum: 'bg-green-100 text-green-900'
 };
 
 export const DRAWER_SNAP_POINTS = ['220px', 0.5, 1];

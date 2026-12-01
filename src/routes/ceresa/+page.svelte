@@ -1,4 +1,4 @@
-<main class="mx-auto max-w-prose mt-10">
+<main class="mx-auto mt-10 max-w-prose">
 	<h1 class="h1">Alice Ceresa</h1>
 	<p>
 		Alice Ceresa (Basilea, 25 gennaio 1923 - Roma, 22 dicembre 2001) trascorre l’infanzia tra

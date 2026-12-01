@@ -42,8 +42,8 @@ export function setDrawerLarge() {
 }
 
 // Comments and semantic annotations
-export const showComments = $state({state: true});
-export const showAnnotations = $state({state: true});
+export const showComments = $state({ state: true });
+export const showAnnotations = $state({ state: true });
 
 // Sequence Toggles
 export const isOpenSeqPanel = $state({ state: false });

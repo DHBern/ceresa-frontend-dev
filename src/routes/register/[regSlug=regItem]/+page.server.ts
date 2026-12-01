@@ -5,7 +5,12 @@ import { documents as allDocsRaw } from '$lib/data/documents.json';
 import { map_previews } from '$lib/data/map_previews.json';
 import { resolveDoc } from '$lib/functions/ease_of_use/resolveDoc';
 import { resolveIIIFUrl } from '$lib/functions/ease_of_use/resolveIIIFUrl';
-import type { TDocKeys, TDocuments, TTextDocKeys, TTextDocuments } from '$lib/types/documents/TDocuments';
+import type {
+	TDocKeys,
+	TDocuments,
+	TTextDocKeys,
+	TTextDocuments
+} from '$lib/types/documents/TDocuments';
 import type { TRegister, TRegKeysFlat, TRegTypes } from '$lib/types/register/TRegister';
 import { resolveReg } from '$lib/functions/ease_of_use/resolveReg';
 import type { TPeopleKeys } from '$lib/types/register/TPeopleKeys';
