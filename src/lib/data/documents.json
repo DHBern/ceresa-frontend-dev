@@ -14,7 +14,7 @@
 					"title_editorial": "[Emily Brontë]",
 					"language": "it",
 					"keywords": null,
-					"observations": "appunto/titolo di Ceresa sul primo foglio in alto: \"Lettura[?] su Emily Bronte. Circolo della Rosa\"",
+					"observations": null,
 					"date": {
 						"from": "1991-06-20",
 						"to": "1991-06-20"
@@ -78,7 +78,7 @@
 					"title_editorial": "[Intervento all'Istituto Svizzero]",
 					"language": "it",
 					"keywords": null,
-					"observations": "è postumo?? Lo editiamo?? Da dove viene il titolo? Sul primo foglio in alto c'è un appunto ms. illeggibile -> ??",
+					"observations": null,
 					"date": {
 						"from": "1991",
 						"to": "1991"
@@ -139,7 +139,7 @@
 					"title_editorial": "Anima [1]",
 					"language": "it",
 					"keywords": null,
-					"observations": "Cinque redazioni ds., di cui quattro numerate a penna dall'autrice, da ordinarsi: foglio non numerato, 4,3,2,1. il ds.1 è posteriore. una versione è conservata in Dizionario eliminabile. Voce pubblicata in francese (Ame). La stampa francese corrisponde alla versione 3 dei ds.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -194,7 +194,7 @@
 					"title_editorial": "Animale",
 					"language": "it",
 					"keywords": null,
-					"observations": "Animale ha due versioni numerate 1 e 2. Una versione è conservata in Dizionario eliminabile. La voce Animali ha una sola versione ds. senza correzioni.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -304,7 +304,7 @@
 					"title_editorial": "Animus",
 					"language": "it",
 					"keywords": null,
-					"observations": "Versione unica ds. con correzioni ds. e ms.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -359,7 +359,7 @@
 					"title_editorial": "Apparenza",
 					"language": "it",
 					"keywords": null,
-					"observations": "redazione unica su un f. ds, numerata 1.1",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -414,7 +414,7 @@
 					"title_editorial": "Bellezza",
 					"language": "it",
 					"keywords": null,
-					"observations": "redazione unica su un f. ds, numerata 1.1",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -527,7 +527,7 @@
 					"title_editorial": "Cattolica (chiesa la)",
 					"language": "it",
 					"keywords": null,
-					"observations": "una sola redazione su carta numerata 1. Un'ulteriore versione è conservata in Dizionario eliminato.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -582,7 +582,7 @@
 					"title_editorial": "Coscienza [1]",
 					"language": "it",
 					"keywords": null,
-					"observations": "Quattro fogli. due fogli costituiscono un fascicolo, numerato a penna nera 1 e 2. Il terzo e quarto foglio non sono numerati e sembrano rielaborazioni incomplete dell'incipit e di parte mediana.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -637,7 +637,7 @@
 					"title_editorial": "Cultura [1]",
 					"language": "it",
 					"keywords": null,
-					"observations": "Due fogli numerati 3a e 3b sono anteriori; segue 2, versione di una pagina inconclusa, e infine 1. il foglio 1 costituisce la vesione definitiva.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -692,7 +692,7 @@
 					"title_editorial": "Democristiano/a",
 					"language": "it",
 					"keywords": null,
-					"observations": "un solo foglio numerato 1-1.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -747,7 +747,7 @@
 					"title_editorial": "(Dio)",
 					"language": "it",
 					"keywords": null,
-					"observations": "Un solo foglio numerato 1-1. La penna nera cancella un 2 scritto a macchina. La parentesi tonda che racchiude il lemma è nell'originale.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -802,7 +802,7 @@
 					"title_editorial": "Donna",
 					"language": "it",
 					"keywords": null,
-					"observations": "Una sola redazione su due fogli, numerati rispettivamente 1 (a penna) e 2 (a macchina). Un'ulteriore versione è conservata nel materiale eliminabile.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -857,7 +857,7 @@
 					"title_editorial": "Etologia",
 					"language": "it",
 					"keywords": null,
-					"observations": "Una sola redazione su due fogli, rispettivamente numerati 1 (a penna) e 2 (a macchina). un'ulteriore versione è conservata nel materiale eliminabile.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -912,7 +912,7 @@
 					"title_editorial": "Eva",
 					"language": "it",
 					"keywords": null,
-					"observations": "Ds. numerato a penna 1-1. Unica versione, un solo foglio.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -967,7 +967,7 @@
 					"title_editorial": "Famiglia",
 					"language": "it",
 					"keywords": null,
-					"observations": "Due redazioni: la prima, non numerata, è sullo stesso foglio della voce Figli. La seconda è numerata a penna 1-1. La terza non è numerata.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1187,7 +1187,7 @@
 					"title_editorial": "Figli",
 					"language": "it",
 					"keywords": null,
-					"observations": "Una sola redazione non numerata, contenuta nel foglio \"Famiglia\".",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1297,7 +1297,7 @@
 					"title_editorial": "Lavoro",
 					"language": "it",
 					"keywords": null,
-					"observations": "Presenza di una versione in \"dizionario eliminabile\" come integrarla ??",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1407,7 +1407,7 @@
 					"title_editorial": "Letteratura",
 					"language": "it",
 					"keywords": null,
-					"observations": "Diverse elaborazioni che recano titoli simili Letterario (personaggio femminile il), Letterario (personaggio il), Letteratura.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1570,7 +1570,7 @@
 					"title_editorial": "Madre",
 					"language": "it",
 					"keywords": null,
-					"observations": "Elaborazioni presenti in Dizionario eliminabile e Diz eliminato",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1625,7 +1625,7 @@
 					"title_editorial": "Maschile",
 					"language": "it",
 					"keywords": null,
-					"observations": "Più elaborazioni della voce",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1683,7 +1683,7 @@
 					"title_editorial": "Moda femminile",
 					"language": "it",
 					"keywords": null,
-					"observations": "presente una versione in Diz eliminato",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1741,7 +1741,7 @@
 					"title_editorial": "Morale. Moralità",
 					"language": "it",
 					"keywords": null,
-					"observations": "presente una versione in Diz eliminato",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1854,7 +1854,7 @@
 					"title_editorial": "Norma. Normalità",
 					"language": "it",
 					"keywords": null,
-					"observations": "sulla stessa pagina di natura naturale",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -1964,7 +1964,7 @@
 					"title_editorial": "Pornografia",
 					"language": "it",
 					"keywords": null,
-					"observations": "Presente anche in Diz eliminabile",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2019,7 +2019,7 @@
 					"title_editorial": "Psicologia [1]",
 					"language": "it",
 					"keywords": null,
-					"observations": "3 versioni nel documento",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2074,7 +2074,7 @@
 					"title_editorial": "Psicologia [2]",
 					"language": "it",
 					"keywords": null,
-					"observations": "3 versioni nel documento",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2349,7 +2349,7 @@
 					"title_editorial": "Vita",
 					"language": "it",
 					"keywords": null,
-					"observations": "presente una versione in Diz Eliminabile in Generare",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2404,7 +2404,7 @@
 					"title_editorial": "Svizzera (la)",
 					"language": "it",
 					"keywords": null,
-					"observations": "presenza di più versioni con correzioni. presenza di una busta.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2464,7 +2464,7 @@
 					"title_editorial": "Aborto (liberalizzazione del)",
 					"language": "it",
 					"keywords": null,
-					"observations": "più redazioni presenti. Quella edita viene dal DIz eliminabile, presente anche una versione in Diz eliminato",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2522,7 +2522,7 @@
 					"title_editorial": "Adamo",
 					"language": "it",
 					"keywords": null,
-					"observations": "fascicoletto",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2577,7 +2577,7 @@
 					"title_editorial": "Amore",
 					"language": "it",
 					"keywords": null,
-					"observations": "fascicoletto",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -2854,7 +2854,7 @@
 					"title_editorial": "Prefazione per Gli altri",
 					"language": "it",
 					"keywords": null,
-					"observations": "Originariamente l’avevamo messo negli editi; in realtà risulta trattarsi di un inedito (cfr. tesi Rodesino).",
+					"observations": null,
 					"date": {
 						"from": "1945/1946",
 						"to": "1945/1946"
@@ -3076,7 +3076,7 @@
 					"title_editorial": "Autobiografie / II. Io cannibale",
 					"language": "it",
 					"keywords": null,
-					"observations": "A-1-b/1-4 contiene sia Autobiografie/II. Io cannibale che Autobiografie / IV e una stesura di Autobiografie / III",
+					"observations": null,
 					"date": {
 						"from": "1946-10-05",
 						"to": "1946-10-05"
@@ -3138,7 +3138,7 @@
 					"title_editorial": "Autobiografie (IV)",
 					"language": "it",
 					"keywords": null,
-					"observations": "A-1-b/1-4 contiene sia Autobiografie/II. Io cannibale che Autobiografie / IV e una stesura di Autobiografie / III",
+					"observations": null,
 					"date": {
 						"from": "1946-10-05",
 						"to": "1946-10-05"
@@ -3194,7 +3194,7 @@
 					"title_editorial": "Autobiografie (III)",
 					"language": "it",
 					"keywords": null,
-					"observations": "L’incipit di Autobiografie / III presente sotto A-1-b/1-4 è precedente alla stesura di A-1-b/1 e meno completo e viene perciò escluso dall’edizione.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3252,7 +3252,7 @@
 					"title_editorial": "La strega",
 					"language": "it",
 					"keywords": null,
-					"observations": "datazione Helveticarchives: ca. 1940",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3310,7 +3310,7 @@
 					"title_editorial": "La macchina psicoanalitica",
 					"language": "it",
 					"keywords": null,
-					"observations": "il verso è stato ruotato di 180°",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3362,7 +3362,7 @@
 					"title_editorial": "Il monologo",
 					"language": "it",
 					"keywords": null,
-					"observations": "stesura 1: ms. di 3 ff. solo recto (formato piccolo); stesura 2: ms. di 20 ff. solo recto, num. prog. da 1 a 17 ma con inseriti ulteriori ff. non num.; stesura 3: ds. di 7 ff. solo recto (ciascun foglio presente in più copie; copia carbone, ecc.). Qualcosa non torna: la prima pagina presenta «Il Monologo / I», la seconda, numerata in arabo sul margine alto («2») sembra proseguire con testo diverso; stesura 4: ms. di 11 ff. sul solo recto (ma in realtà sono 4 ff., di ciascuno presenti più copie). Anche qui: c’è una discontinuità tra il f. 1 («Monologo / I») e il secondo.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3415,7 +3415,7 @@
 					"title_editorial": "Aridità",
 					"language": "it",
 					"keywords": null,
-					"observations": "Nella copia sembrano trasposte le stesse corr. manoscritte dell’originale.",
+					"observations": null,
 					"date": {
 						"from": "1951-03",
 						"to": "1951-03"
@@ -3468,7 +3468,7 @@
 					"title_editorial": "[Oh Messina oh mia cara dal fondo dei tempi vani]",
 					"language": "it",
 					"keywords": null,
-					"observations": "titolo = primo verso",
+					"observations": null,
 					"date": {
 						"from": "1948-03-18",
 						"to": "1948-03-18"
@@ -3521,7 +3521,7 @@
 					"title_editorial": "[Può darsi che la nostra insensibilità]",
 					"language": "it",
 					"keywords": null,
-					"observations": "titolo = primo verso; genere: da vedere se si può categorizzare come poesia, Ceresa stessa fa una metariflessione sulla questione. Abbiamo anche la digitalizzazione di una fotocopia del ds.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3574,7 +3574,7 @@
 					"title_editorial": "Messina. Dramma in tre atti",
 					"language": "it",
 					"keywords": null,
-					"observations": "Contiene 3 scene, ma della quarta c’è solo il titolo. Niente secondo e terzo atto.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3637,7 +3637,7 @@
 					"title_editorial": "[piantina Messina]",
 					"language": "it",
 					"keywords": null,
-					"observations": "Da capire se/come editare questa piantina - ??; genere letterario??",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3690,7 +3690,7 @@
 					"title_editorial": "Stratificazione",
 					"language": "it",
 					"keywords": null,
-					"observations": "Pagine numerate da 1 a 99.",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3743,7 +3743,7 @@
 					"title_editorial": "[Eloise]",
 					"language": "it",
 					"keywords": null,
-					"observations": "Cartella verde intitolata \"Eloise ultime in corso 2001\" che contiene più testi: A-1-b/7-8 (1): 9 ff ds. con correzioni ms; A-1-b/7-8 (2): 3 ff. numerati (10-11-12); A-1-b/7-8 (3): 3 ff.ds; A-1-b/7-8: (3 ms non numerati solo recto, 7 ds. non numerati solo recto, 5 ff. ds numerati; titolo Grammatica 4 ds numerati, 3 ds numerati, 1 f sciolto); foglietti manoscritti. considerarlo come unico documento ??",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3796,7 +3796,7 @@
 					"title_editorial": "Vittorini et la nouvelle prose italienne",
 					"language": "it",
 					"keywords": null,
-					"observations": "ev. ne esiste un edito? Sono davvero di Ceresa le corr. ms.?",
+					"observations": null,
 					"date": {
 						"from": "1943",
 						"to": "1943"
@@ -3871,7 +3871,7 @@
 					"title_editorial": "Per un catalogo di Afro",
 					"language": "it",
 					"keywords": null,
-					"observations": "ev. ne esiste un edito?",
+					"observations": null,
 					"date": {
 						"from": "1952-05-10",
 						"to": "1952-05-10"
@@ -3924,7 +3924,7 @@
 					"title_editorial": "Da: \"Sisterhood Is Powerful\" di Susan Brownmiller, 1970",
 					"language": "it",
 					"keywords": null,
-					"observations": "ed. originale: cfr. Martina Della Casa, Alice Ceresa e l'universo anglofono, in Alice Ceresa, tradotta e traduttrice, a cura di Tatiana Crivelli e Tania Collani, Firenze, Società Editrice Fiorentina, 2025, pp. 191-209: 202. (link risorse online: indicato da Della Casa per l'ed. originale, ma ev. non funziona più?); c'è un ultimo foglio con appunti di Ceresa, non lo editiamo, vero?",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -3981,7 +3981,7 @@
 					"title_editorial": "Anima [2]",
 					"language": "it",
 					"keywords": null,
-					"observations": "versione RSI",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -4143,7 +4143,7 @@
 					"title_editorial": "Aborto [1]",
 					"language": "it",
 					"keywords": null,
-					"observations": "fascicoletto",
+					"observations": null,
 					"date": {
 						"from": null,
 						"to": null
@@ -4251,7 +4251,7 @@
 					"title_editorial": "Gli altri. Prima parte",
 					"language": "it",
 					"keywords": null,
-					"observations": "Con frontespizio e indice. Nel volumetto è presente una foto di Moravia inserita a p. 175. Non ne abbiamo richiesta la riproduzione, ma ci è arrivata (dig. 003-1-1 e 003-1-2); inserirla?? Inserire l'ultima pagina??",
+					"observations": null,
 					"date": {
 						"from": "1943-04-30",
 						"to": "1943-04-30"
@@ -4314,7 +4314,7 @@
 					"title_editorial": "Gli altri. Terza parte",
 					"language": "it",
 					"keywords": null,
-					"observations": "Includere il frontespizio? è pubblicata come \"Seconda parte\"; c'è una correzione ms. che indica che si tratta della terza parte.",
+					"observations": null,
 					"date": {
 						"from": "1943-07-25",
 						"to": "1943-07-25"
@@ -4376,7 +4376,7 @@
 					"title_editorial": "Complicazioni",
 					"language": "it",
 					"keywords": null,
-					"observations": "indice richiesto, andrà inserito! è \"in volume\", vero??",
+					"observations": null,
 					"date": {
 						"from": "1994",
 						"to": "1994"
@@ -4429,7 +4429,7 @@
 					"title_editorial": "[lettera al] signor P. [+] Preambolo [al Ratto delle Sabine]",
 					"language": "it",
 					"keywords": null,
-					"observations": "il frontespizio non c'è all'ASL. In realtà sono due testi -> ev. da separare e farne due identifier (dipende da come verranno editi)?? ; genere testuale??; è corretto il n. 7 e il mese??",
+					"observations": null,
 					"date": {
 						"from": "1946-07",
 						"to": "1946-07"
@@ -4486,7 +4486,7 @@
 					"title_editorial": "Vom Danebendenken",
 					"language": "de",
 					"keywords": null,
-					"observations": "con un'illustrazione",
+					"observations": null,
 					"date": {
 						"from": "1944-05-19",
 						"to": "1944-05-19"
@@ -4539,7 +4539,7 @@
 					"title_editorial": "Es gibt in jedem Leben so etwas wie eine Leiter...",
 					"language": "de",
 					"keywords": null,
-					"observations": "con un'illustrazione",
+					"observations": null,
 					"date": {
 						"from": "1945-01-05",
 						"to": "1945-01-05"
@@ -4592,7 +4592,7 @@
 					"title_editorial": "Von der Phantasielosigkeit",
 					"language": "de",
 					"keywords": null,
-					"observations": "con un'illustrazione",
+					"observations": null,
 					"date": {
 						"from": "1945-04-06",
 						"to": "1945-04-06"
@@ -4645,7 +4645,7 @@
 					"title_editorial": "Ein Tag beim Schweizerischen Arbeiterhilfswerk in Mailand",
 					"language": "de",
 					"keywords": null,
-					"observations": "con una foto (fatta da Ceresa?)",
+					"observations": null,
 					"date": {
 						"from": "1945-12-28",
 						"to": "1945-12-28"
@@ -4698,7 +4698,7 @@
 					"title_editorial": "Portrait einer jungen Schriftstellerin",
 					"language": "de",
 					"keywords": null,
-					"observations": "con una foto (fatta da Ceresa?)",
+					"observations": null,
 					"date": {
 						"from": "1949-11-04",
 						"to": "1949-11-04"
@@ -4866,7 +4866,7 @@
 					"title_editorial": "Der Moralist ohne Moral. Alberto Moravia: Il Conformista – Bompiani, Mailand",
 					"language": "de",
 					"keywords": null,
-					"observations": "con una foto",
+					"observations": null,
 					"date": {
 						"from": "1951-09-21",
 						"to": "1951-09-21"
@@ -4919,7 +4919,7 @@
 					"title_editorial": "Amerikana. Amerikanische und europäische Tradition in der jungen amerikanischen Literatur. Carson McCullers und Truman Capote",
 					"language": "de",
 					"keywords": null,
-					"observations": "il titolo \"Amerikana\" comprende non solo l'articolo di Ceresa (intitolato Amerikanische und europäische Tradition[...]), ma anche un altro articolo, con un (sotto)titolo diverso e non di Ceresa.",
+					"observations": null,
 					"date": {
 						"from": "1950-08-04",
 						"to": "1950-08-04"
@@ -4972,7 +4972,7 @@
 					"title_editorial": "Petit tableau d'une polémique",
 					"language": "fr",
 					"keywords": null,
-					"observations": "includere il frontespizio?",
+					"observations": null,
 					"date": {
 						"from": "1964",
 						"to": "1964"
@@ -5031,7 +5031,7 @@
 					"title_editorial": "Assenteismo e confusione della \"cultura operante\"",
 					"language": "it",
 					"keywords": null,
-					"observations": "Attenzione: nell'archivio digitale è la segnatura A-5-b_6! Il link helveticarchives si riferisce a questa entrata. -> ??",
+					"observations": null,
 					"date": {
 						"from": "1968-04",
 						"to": "1968-04"
@@ -5084,7 +5084,7 @@
 					"title_editorial": "Nuovo Lorenz",
 					"language": "it",
 					"keywords": null,
-					"observations": "È nella scatola n. SF1, con A-5-b/9 (formato più grande). La mappetta bianca ha una segnatura sbagliata (A-5-a/18)",
+					"observations": null,
 					"date": {
 						"from": "1973-11-22",
 						"to": "1973-11-22"
@@ -5137,7 +5137,7 @@
 					"title_editorial": "Uscito il \"Diario di lavoro\". Brogliaccio di Brecht",
 					"language": "it",
 					"keywords": null,
-					"observations": "È nella scatola n. SF1, con A-5-b/8 (formato più grande). La mappetta bianca ha una segnatura sbagliata (A-5-a/17)",
+					"observations": null,
 					"date": {
 						"from": "1974-04-04",
 						"to": "1974-04-04"
@@ -5190,7 +5190,7 @@
 					"title_editorial": "Nascere già emigrata",
 					"language": "it",
 					"keywords": null,
-					"observations": "titolo del numero (?): Rosa dei venti",
+					"observations": null,
 					"date": {
 						"from": "1994-11",
 						"to": "1994-11"
@@ -5243,7 +5243,7 @@
 					"title_editorial": "Due teorie",
 					"language": "it",
 					"keywords": null,
-					"observations": "indice richiesto; titolo del numero (?): Scrivere di sé; escludiamo la dig. A-5-b_18_002??",
+					"observations": null,
 					"date": {
 						"from": "1999",
 						"to": "1999"
@@ -5296,7 +5296,7 @@
 					"title_editorial": "Biblioteche popolari, problemi e esperienze",
 					"language": "it",
 					"keywords": null,
-					"observations": "includere il frontespizio? ; il titolo non è integralmente leggibile sulla digitalizzazione",
+					"observations": null,
 					"date": {
 						"from": "1967",
 						"to": "1967"
@@ -5357,7 +5357,7 @@
 					"title_editorial": "Relazione di lavoro del settore biblioteca per i Centri di cultura popolare al 1° gennaio 1970",
 					"language": "it",
 					"keywords": null,
-					"observations": "Ev. non è molto rilevante per l’edizione (da valutare) - ??",
+					"observations": null,
 					"date": {
 						"from": "1970",
 						"to": "1970"
@@ -5417,7 +5417,7 @@
 					"title_editorial": "Sabina e il fantasma",
 					"language": "it",
 					"keywords": null,
-					"observations": "tipologia testuale??",
+					"observations": null,
 					"date": {
 						"from": "1952",
 						"to": "1952"
@@ -5470,7 +5470,7 @@
 					"title_editorial": "L'emigrante. Situazioni e condizioni di partenza",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1964 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1964",
 						"to": "1964"
@@ -5523,7 +5523,7 @@
 					"title_editorial": "Libro o lettura",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1964 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1964",
 						"to": "1964"
@@ -5576,7 +5576,7 @@
 					"title_editorial": "Introduzione all'arte figurativa moderna",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1964 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1964",
 						"to": "1964"
@@ -5629,7 +5629,7 @@
 					"title_editorial": "Esame critico delle schede di lettura",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1964 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1964",
 						"to": "1964"
@@ -5682,7 +5682,7 @@
 					"title_editorial": "Il Jazz",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1965 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1965",
 						"to": "1965"
@@ -5735,7 +5735,7 @@
 					"title_editorial": "Letteratura come cultura o come estetismo?",
 					"language": "it",
 					"keywords": null,
-					"observations": "I numeri del 1965 sono rilegati e non hanno segnature diverse nel lascito",
+					"observations": null,
 					"date": {
 						"from": "1965",
 						"to": "1965"
@@ -5787,7 +5787,7 @@
 					"title_editorial": "[Hans Arp, Poesie]",
 					"language": "it",
 					"keywords": null,
-					"observations": "la data è quella del concerto > ??",
+					"observations": null,
 					"date": {
 						"from": "1961-02-02",
 						"to": "1961-02-02"
