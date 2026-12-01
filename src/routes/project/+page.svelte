@@ -6,7 +6,8 @@
 	<section class="">
 		<h1 class="h1 mb-10">Progetto</h1>
 		<h2 class="h2">
-			Edizione digitale degli inediti, dispersi, postumi. Gender, plurilinguismo, transnazionalità
+			Arcipelago Ceresa. Edizione digitale degli inediti, dispersi, postumi. Gender, plurilinguismo,
+			transnazionalità
 		</h2>
 		<p>
 			Il progetto <em>Arcipelago Ceresa</em> mira a rendere accessibile, ricontestualizzare e
