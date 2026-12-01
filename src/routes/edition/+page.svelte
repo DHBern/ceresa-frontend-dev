@@ -22,7 +22,7 @@
 		{#each Object.values(dict_docGenreTypes) as genre}
 			<div class="flex max-w-prose flex-col">
 				<h2 class="h4">{genre.label_plural}</h2>
-				<p class="line-clamp-5">{genre.description[0]}</p>
+				<p class="line-clamp-5">{@html genre.description[0]}</p>
 				<div class="mt-5 flex flex-wrap justify-start gap-2">
 					<a class="preset-btn-round --normal" href={resolve(`/edition/${genre.slug}`)}>
 						<i class="fa-arrow-right fa-solid mr-4" aria-hidden="true"></i>Vedi documenti</a

@@ -505,7 +505,7 @@
 		<div class="my-10 mt-5">
 			<h1 class="h1">{data.genreTypeLabel}</h1>
 			{#each data.genreTypeDescription as paragraph}
-				<p class="max-w-prose">{paragraph}</p>
+				<p class="max-w-prose">{@html paragraph}</p>
 			{/each}
 		</div>
 
