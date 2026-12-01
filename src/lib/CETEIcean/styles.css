@@ -609,26 +609,6 @@ tei-gap {
 	tei-choice > tei-expan {
 		display: none;
 	}
-	tei-choice > tei-sic,
-	tei-choice > tei-orig,
-	tei-choice > tei-abbr {
-	}
-	tei-choice > tei-orig {
-		&::before {
-			content: '[';
-		}
-		&::after {
-			content: ']';
-		}
-	}
-	tei-choice > tei-abbr {
-		&::before {
-			content: '[';
-		}
-		&::after {
-			content: ']';
-		}
-	}
 }
 
 /* -------------------------------- */
