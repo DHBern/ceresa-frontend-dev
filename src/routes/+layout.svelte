@@ -27,7 +27,7 @@
 	<aside
 		in:slide={{ duration: 300 }}
 		out:slide={{ duration: 300 }}
-		class="fixed bottom-0 z-499999999 max-h-[80vh] w-full overflow-y-auto border-t border-foreground bg-green-50 text-foreground shadow-lg"
+		class="bg-audioplayer fixed bottom-0 z-499999999 max-h-[80vh] w-full overflow-y-auto border-t border-foreground text-foreground shadow-lg"
 	>
 		{#if currentlyPlayingAudio.value}
 			<AudioPlayer />

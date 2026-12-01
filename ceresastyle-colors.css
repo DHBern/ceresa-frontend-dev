@@ -34,6 +34,7 @@
 	--warning: var(--color-red-500);
 	--accent: var(--color-primary-100);
 	--accent-foreground: hsl(204 80% 16%);
+	--audioplayer: var(--color-green-50);
 
 	/* Content Note Colors */
 	--cn-warning: rgb(255, 206, 131);
@@ -98,6 +99,7 @@
 	--warning: var(--color-red-500);
 	--accent: var(--color-primary-600);
 	--accent-foreground: hsl(204 94% 94%);
+	--audioplayer: hsl(120, 9%, 15%);
 
 	/* Content Note Colors */
 	--cn-warning: rgb(255, 206, 131);
@@ -199,6 +201,7 @@
 	--color-warning: var(--warning);
 	--color-accent: var(--accent);
 	--color-accent-foreground: var(--accent-foreground);
+	--color-audioplayer: var(--audioplayer);
 }
 
 /* UI-Elements*/
